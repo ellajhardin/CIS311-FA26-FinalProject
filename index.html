@@ -19,7 +19,7 @@
   <script src="js/main.js" defer></script>
 </head>
 
-<body class>
+<body class="bg-white text-purple">
   <!-- SVG sprite: each <symbol> is drawn wherever <use href="#icon-..."> appears. -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="icon-menu" viewBox="0 0 24 24">
@@ -59,19 +59,106 @@
  
 
   <!-- ===================== HEADER ===================== -->
+
+  <header class="fixed inset-0 bg-purple text-white h-(--header-height) flex items-center z-50">
+
+    <button class="grid size-11 place-items-center text-2xl lg:hidden">
+      <svg class="stroke-current stroke-2 icon">
+        <use href="#icon-menu" />
+      </svg>
+    </button>
+
+    <nav class="hidden lg:block">
+      navigation links
+    </nav>
+
+
+    <a class="absolute top-0 w-50 left-1/2 -translate-x-1/2" href="#"> 
+      <img src="assets/images/logo.png" alt="">
+    </a>
+
+  </header>
   
 
   <!-- ===================== MOBILE MENU (native dialog) ===================== -->
 
 
-  <main id="main">
+  <main id="main" class="mt-(--header-height)">
     <!-- ===================== HERO ===================== -->
    
 
     <!-- ===================== PRODUCT ===================== -->
+
+    <section class="grid gap-10 grid-cols-[minmax(0,1fr)_minmax(0,1fr)] w-full">
+
+      <!-- Left -->
+      <div class="min-w-0">
+        <div class="min-w-0" data-carousel>
+                <ul class="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain scrollbar-none" data-carousel-track
+                  tabindex="0" aria-label="Product photos">
+                  <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+                      src="assets/images/gallery-1.png" alt="Box of Wild Blueberry Snack'n Waffles" width="800" height="800">
+                  </li>
+                  <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+                      src="assets/images/gallery-2.png" alt="Single wrapped Wild Blueberry waffle" width="800" height="800"
+                      loading="lazy"></li>
+                  <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+                      src="assets/images/gallery-3.jpg" alt="Wrapped waffle packed in a lunch box with fruit" width="800"
+                      height="800" loading="lazy"></li>
+                  <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+                      src="assets/images/gallery-4.jpg" alt="Box of waffles on a kitchen counter" width="800" height="800"
+                      loading="lazy"></li>
+                  <li class="flex-none basis-full snap-center"><img class="aspect-square w-full object-cover"
+                      src="assets/images/gallery-5.jpg" alt="Wild Blueberry waffles falling through the air" width="800"
+                      height="800" loading="lazy"></li>
+                </ul>
+
+                <!-- Desktop: thumbnails -->
+                <ul class="mt-1.5 hidden grid-cols-5 gap-1.5 md:grid">
+                  <li><button
+                      class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                      type="button" data-carousel-go="0" aria-label="Show photo 1"><img
+                        class="aspect-square w-full object-cover" src="assets/images/gallery-1-thumb.png" alt="" width="240"
+                        height="240"></button></li>
+                  <li><button
+                      class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                      type="button" data-carousel-go="1" aria-label="Show photo 2"><img
+                        class="aspect-square w-full object-cover" src="assets/images/gallery-2-thumb.png" alt="" width="240"
+                        height="240"></button></li>
+                  <li><button
+                      class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                      type="button" data-carousel-go="2" aria-label="Show photo 3"><img
+                        class="aspect-square w-full object-cover" src="assets/images/gallery-3-thumb.jpg" alt="" width="240"
+                        height="240"></button></li>
+                  <li><button
+                      class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                      type="button" data-carousel-go="3" aria-label="Show photo 4"><img
+                        class="aspect-square w-full object-cover" src="assets/images/gallery-4-thumb.jpg" alt="" width="240"
+                        height="240"></button></li>
+                  <li><button
+                      class="block w-full outline-3 -outline-offset-3 outline-transparent transition-[outline-color] duration-200 focus-visible:outline-purple-dark aria-[current=true]:outline-focus"
+                      type="button" data-carousel-go="4" aria-label="Show photo 5"><img
+                        class="aspect-square w-full object-cover" src="assets/images/gallery-5-thumb.jpg" alt="" width="240"
+                        height="240"></button></li>
+                </ul>
+        </div>
+
+
+      </div>
+
+      <!-- Right -->
+      <div class="min-w-0">
+        right
+      </div>
+
+    </section>
     
 
     <!-- ===================== PARALLAX BANNER ===================== -->
+
+      <section class="photo-band">
+        <img src="assets/images/lunchbox-banner.jpg" alt="" class="photo-band-img">
+      </section>
    
 
 
