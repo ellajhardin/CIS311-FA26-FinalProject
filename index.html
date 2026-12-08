@@ -60,7 +60,7 @@
 
   <!-- ===================== HEADER ===================== -->
 
-  <header class="fixed inset-0 bg-purple text-white h-(--header-height) flex items-center z-50">
+  <header class="fixed inset-0 bg-purple text-white h-(--header-height) flex items-center z-50 border-b border-white">
 
     <button class="grid size-11 place-items-center text-2xl lg:hidden">
       <svg class="stroke-current stroke-2 icon">
@@ -68,8 +68,16 @@
       </svg>
     </button>
 
-    <nav class="hidden lg:block">
-      navigation links
+    <nav class="hidden lg:flex items-center justify-between w-full m-10">
+      <div>
+        <a class="p-5 font-bold" href="#">SNACK'N WAFFLES</a>
+        <a class="p-5 font-bold" href="#">STUFFED WAFFLES</a>
+        <a class="p-5 font-bold" href="#">FOOD SERVICE</a>
+      </div>
+
+      <svg class="icon fill-none w-8 h-8 stroke-current stroke-2" aria-hidden="true">
+        <use href="#icon-search" />
+      </svg> 
     </nav>
 
 
@@ -84,7 +92,17 @@
 
 
   <main id="main" class="mt-(--header-height)">
+
     <!-- ===================== HERO ===================== -->
+    <div class="bg-hero bg-cover bg-bottom-left flex flex-row pt-10 pb-20 text-white text-center items-center justify-between">
+      <img class="w-1/4 pb-20" src="assets/images/hero-waffle.png" alt="A blueberry waffle">
+      <div class="">
+      <h1 class="font-heading font-bold lg:text-[94px]">WILD BLUEBERRY!</h1>
+      <h2 class="font-script lg:text-[50px]">READY TO EAT,<br>ALREADY SWEET!</h2> 
+      </div>
+      <img class="w-1/4 pb-20" src="assets/images/hero-pack.png" alt="A blueberry waffle package">
+    </div>
+
    
 
     <!-- ===================== PRODUCT ===================== -->
@@ -92,7 +110,7 @@
     <section class="grid gap-10 grid-cols-[minmax(0,1fr)_minmax(0,1fr)] w-full">
 
       <!-- Left -->
-      <div class="min-w-0">
+      <div class="min-w-0 m-10">
         <div class="min-w-0" data-carousel>
                 <ul class="flex snap-x snap-mandatory overflow-x-auto overscroll-x-contain scrollbar-none" data-carousel-track
                   tabindex="0" aria-label="Product photos">
@@ -142,15 +160,127 @@
                         height="240"></button></li>
                 </ul>
         </div>
-
-
       </div>
 
       <!-- Right -->
-      <div class="min-w-0">
-        right
-      </div>
+      <div class="min-w-0 p-20">
+        
+        <h2 class="font-heading font-bold lg:text-[70px]">Wild Blueberry!</h2>
+        <p class="text-black pb-10 text-xl">
+          Phenomenal flavor, straight out of the freezer! 
+          Snack'n Waffles are ready to eat, already sweet 
+          making them the perfect breakfast, lunch and snack, 
+          no matter how much else you have on your plate! 
+        </p>
 
+        <ul class="text-black list-[circle] pl-16 space-y-3">
+          <li>4 individually wrapped Snack'n Waffles per box</li>
+          <li>42% less sugar than waffles with syrup</li>
+          <li>5g of protein</li>
+          <li>Made in a nut free facility</li>
+          <li>No artificial flavors, preservatives or colors added</li>
+          <li>No high fructose corn syrup</li>
+        </ul>
+
+        <div class="mt-8 font-body text-ink">
+          <details class="group border-b border-line" name="product-info">
+            <summary class="class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden"">
+              Ingredients
+            <svg class="icon fill-none stroke-current stroke-2 transition-transform group-open:rotate-90" aria-hidden="true">
+              <use href="#icon-chevron-right" />
+            </svg>
+          </summary>
+          <p class="px-[15px] pb-[15px] text-base leading-[1.6]">
+            Whole Wheat Flour, Wheat Flour, Non-Fat Milk, Beet Sugar, 
+            Palm Fruit Oil RSPO*, Whole Eggs, Yeast, Blueberry Pieces 
+            (Sugar, Wheat Flour, Canola Oil, Wheat Starch, Dextrose, 
+            Colored with Fruit Juice, Natural Flavor, Blueberry Solids, 
+            Sodium Bicarbonate), Salt, Natural Flavor, Butter (Cream, Salt), 
+            Malic Acid, Enzymes, Monk Fruit. *Certified Sustainable Palm Oil.
+          </p>
+          <p class="font-bold pb-[15px]">CONTAINS: MILK, EGG, AND WHEAT.</p>
+          </details>
+
+          <details class="group border-b border-line" name="product-info">
+            <summary class="class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden"">
+              Nutrition
+            <svg class="icon fill-none stroke-current stroke-2 transition-transform group-open:rotate-90" aria-hidden="true">
+              <use href="#icon-chevron-right" />
+            </svg>
+          </summary>
+          <table class="w-full text-base leading-[1.6]">
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">4 servings per container</th>
+              <td class="px-[15px] py-2 text-right"></td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+            <tr class="border-b border-line">
+              <th class="px-[15px] py-2 text-left font-normal">Protein</th>
+              <td class="px-[15px] py-2 text-right">5g</td>
+            </tr>
+          </table>
+          </details>
+        </div>
+      </div>
     </section>
     
 
@@ -160,12 +290,22 @@
         <img src="assets/images/lunchbox-banner.jpg" alt="" class="photo-band-img">
       </section>
    
-
-
     <!-- ===================== MORE FLAVORS ===================== -->
- 
+
+    <h3 class="text-center font-semibold font-header lg:text-[30px] pt-20">MORE FLAVORS TO LOVE</h3>
+
+    <div class="flex justify-between pr-30 pl-30 p-30">
+      <img class="w-1/3" src="assets/images/flavor-buttery-maple-box.png" alt="A box of maple waffles">
+      <img class="w-1/3" src="assets/images/flavor-sweet-cinnamon-box.png" alt="A box of cinnamon waffles">
+    </div>
 
     <!-- ===================== TESTIMONIALS ===================== -->
+
+    <div class="bg-yellow p-100">
+      <div class="p-30 bg-white">
+        <p>Lots of text</p>
+      </div>
+    </div>
     
   </main>
 
