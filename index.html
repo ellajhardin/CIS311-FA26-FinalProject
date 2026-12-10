@@ -184,7 +184,7 @@
 
         <div class="mt-8 font-body text-ink">
           <details class="group border-b border-line" name="product-info">
-            <summary class="class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden"">
+            <summary class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden">
               Ingredients
             <svg class="icon fill-none stroke-current stroke-2 transition-transform group-open:rotate-90" aria-hidden="true">
               <use href="#icon-chevron-right" />
@@ -202,7 +202,7 @@
           </details>
 
           <details class="group border-b border-line" name="product-info">
-            <summary class="class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden"">
+            <summary class="flex cursor-pointer list-none items-center justify-between p-[15px] text-lg font-bold uppercase tracking-[1px] [&::-webkit-details-marker]:hidden">
               Nutrition
             <svg class="icon fill-none stroke-current stroke-2 transition-transform group-open:rotate-90" aria-hidden="true">
               <use href="#icon-chevron-right" />
@@ -328,60 +328,64 @@
 
   <footer class="bg-purple">
 
-    <div class="flex flex-col text-center pt-10">
+    <div class="flex flex-col items-center pt-5">
       <p class="text-white font-heading text-2xl p-5">STAY IN TOUCH</p>
 
-      <p class="text-white border-white border-2 w-[30%] rounded-full text-left m-2 p-2 opacity-50 font-heading">enter your email</p>
+      <label for="username">enter your email</label>
+      <input class="justify-center text-white border-white border-2 w-[30%] rounded-full text-left m-2 p-2 opacity-50 font-heading" type="text" id="username" name="username" placeholder="enter your email">
 
-      <p class="text-white bg-orange border-orange border-2 w-[30%] rounded-full m-2 mt-3 p-2 font-heading tracking-wide uppercase">SUBSCRIBE</p>
+      <p class="text-white text-center bg-orange border-orange border-2 w-[30%] rounded-full m-2 mt-3 p-2 font-heading tracking-wide uppercase">Subscribe</p>
     </div>
 
 
-    <nav aria-label="Footer">
-      <ul class="flex flex-row gap-10">
-        <li><a class="hover:opacity-70 text-white" href="#">Snack'n Waffles</a></li>
+    <nav class="" aria-label="Footer">
+      <ul class="flex flex-row gap-20 justify-center text-xl p-10 uppercase">
+        <li><a class="hover:opacity-70 text-white" href="#">Snack'n <br/> Waffles</a></li>
         <li><a class="hover:opacity-70 text-white" href="#">Stuffed</a></li>
         <li><a class="hover:opacity-70 text-white" href="#">Find us</a></li>
-        <li><a class="hover:opacity-70 text-white" href="#">Food service</a></li>
+        <li><a class="hover:opacity-70 text-white" href="#">Food <br/>service</a></li>
         <li><a class="hover:opacity-70 text-white" href="#">About us</a></li>
         <li><a class="hover:opacity-70 text-white" href="#">FAQ</a></li>
         <li><a class="hover:opacity-70 text-white" href="#">Contact</a></li>
       </ul>
     </nav>
 
-    <img class="" src="assets/images/logo-white.png" alt="Snack'n Waffles" width="150" height="150"
-      loading="lazy">
+    <div class="flex flex-col items-center p-5">
+      <img class="" src="assets/images/logo-white.png" alt="Snack'n Waffles" width="150" height="150"
+        loading="lazy">
 
-    <ul class="">
-      <li>
-        <a class="" href="https://www.instagram.com/snacknwaffles/" target="_blank"
-          rel="noopener">
-          <svg class="icon fill-white" aria-hidden="true">
-            <use href="#icon-instagram" />
-          </svg>
-        </a>
-      </li>
+        <ul class="flex flex-row pt-10 gap-10">
+          <li>
+            <a class="" href="https://www.instagram.com/snacknwaffles/" target="_blank"
+              rel="noopener">
+              <svg class="icon fill-white w-10 h-10" aria-hidden="true">
+                <use href="#icon-instagram" />
+              </svg>
+            </a>
+          </li>
 
-      <li>
-        <a class="" href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank"
-          rel="noopener">
-          <svg class="icon fill-white" aria-hidden="true">
-            <use href="#icon-facebook" />
-          </svg>
-        </a>
-      </li>
+          <li>
+            <a class="" href="https://www.facebook.com/SnacknWafflesOfficial" target="_blank"
+              rel="noopener">
+              <svg class="icon fill-white w-10 h-10" aria-hidden="true">
+                <use href="#icon-facebook" />
+              </svg>
+            </a>
+          </li>
 
-      <li>
-        <a class=""" href="https://www.tiktok.com/@snacknwaffles" target="_blank" rel="noopener">
-          <svg class="icon fill-white" aria-hidden="true">
-            <use href="#icon-tiktok" />
-          </svg>
-        </a>
-      </li>
-    </ul>
+          <li>
+            <a class="" href="https://www.tiktok.com/@snacknwaffles" target="_blank" rel="noopener">
+              <svg class="icon fill-white w-10 h-10" aria-hidden="true">
+                <use href="#icon-tiktok" />
+              </svg>
+            </a>
+          </li>
+        </ul>
 
-    <p class="text-white">Stuffed Snack'n Waffles: Protected by U.S. Patent US 11,910,799 &amp; other pending patent applications.</p>
-    <p class="text-white">&copy; Snack'n Waffles <span data-year>2026</span></p>
+    </div>
+
+    <p class="text-white text-center opacity-[80%]">Stuffed Snack'n Waffles: Protected by U.S. Patent US 11,910,799 &amp; other pending patent applications.</p>
+    <p class="text-white text-center pt-20 pb-5">&copy; Snack'n Waffles <span data-year>2026</span></p>
     </div>
 
   </footer>
